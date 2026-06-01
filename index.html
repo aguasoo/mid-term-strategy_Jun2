@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>운영사업 중기전략 설명회 — Talking Point &amp; 근거</title>
+<link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root {
+--bg: #F2EDE3;
+--card: #FFFFFF;
+--inner: #FAF7EF;
+--blue: #1B4E8C;
+--blue-lt: #EAF1FB;
+--border: #DDD4C3;
+--text: #1A1815;
+--muted: #6A6460;
+--shadow: 0 2px 10px rgba(0,0,0,0.07);
+--font: 'Nanum Myeongjo','Batang','BatangChe','바탕체',Georgia,serif;
+--r: 4px;
+}
+* { box-sizing:border-box; margin:0; padding:0; }
+body {
+background:var(--bg);
+font-family:var(--font);
+color:var(--text);
+line-height:1.82;
+font-size:16px;
+padding:36px 20px 80px;
+}
+.wrap { max-width:880px; margin:0 auto; }
+
+/* ─── PAGE HEADER ─── */
+.ph {
+background:var(--blue);
+color:#fff;
+border-radius:var(--r);
+padding:40px 44px;
+margin-bottom:10px;
+}
+.ph h1 {
+font-size:1.35rem;
+font-weight:800;
+line-height:1.5;
+margin-bottom:16px;
+}
+.ph-meta p {
+font-size:0.88rem;
+opacity:.85;
+line-height:1.8;
+margin-bottom:3px;
+}
+.ph-meta strong { opacity:1; }
+
+/* ─── SECTION LABEL ─── */
+.sl {
+display:flex; align-items:center; gap:10px;
+margin:46px 0 14px;
+}
+.sbadge {
+background:var(--blue); color:#fff;
+font-size:.72rem; font-weight:700;
+padding:3px 10px; border-radius:2px;
+letter-spacing:.03em; white-space:nowrap;
+}
+.sl h2 { font-size:1.12rem; font-weight:800; }
+
+/* ─── CALLOUT ─── */
+.callout {
+border-left:4px solid var(--blue);
+background:var(--blue-lt);
+border-radius:0 3px 3px 0;
+padding:14px 18px;
+margin-bottom:18px;
+font-size:.91rem;
+color:var(--blue);
+font-weight:700;
+line-height:1.75;
+}
+
+/* ─── CARD ─── */
+.card {
+background:var(--card);
+border:1px solid var(--border);
+border-radius:var(--r);
+box-shadow:var(--shadow);
+margin-bottom:18px;
+overflow:hidden;
+}
+
+/* driver header */
+.dhd {
+background:var(--blue); color:#fff;
+padding:16px 24px;
+display:flex; align-items:center; gap:14px;
+}
+.dhd .num {
+width:30px; height:30px; min-width:30px;
+border-radius:50%;
+border:2px solid rgba(255,255,255,.5);
+display:flex; align-items:center; justify-content:center;
+font-weight:800; font-size:.85rem;
+}
+.dhd .big { font-size:1rem; font-weight:700; }
+.dhd .sm { font-size:.8rem; opacity:.75; margin-top:1px; }
+
+.cb { padding:22px 24px; }
+
+/* ─── TALKING POINT ─── */
+.tptag {
+display:inline-block;
+background:var(--blue-lt); color:var(--blue);
+font-size:.7rem; font-weight:800;
+padding:3px 10px; border-radius:2px;
+letter-spacing:.07em; margin-bottom:12px;
+}
+.tplist { list-style:none; padding:0; margin:0 0 20px; }
+.tplist > li {
+position:relative;
+padding-left:18px;
+margin-bottom:8px;
+font-size:.94rem;
+line-height:1.8;
+}
+.tplist > li::before {
+content:'▌';
+position:absolute; left:0; top:5px;
+color:var(--blue); font-size:.6rem;
+}
+
+/* ─── EVIDENCE BOX ─── */
+.ev {
+background:var(--inner);
+border:1px solid var(--border);
+border-radius:3px;
+padding:18px 22px;
+}
+.evtag {
+font-size:.75rem; font-weight:700;
+color:var(--muted);
+letter-spacing:.05em;
+margin-bottom:12px;
+}
+.evtag::before { content:'📎 '; }
+
+.evlist { list-style:none; padding:0; margin:0; }
+.evlist > li {
+padding:7px 0 7px 16px;
+border-bottom:1px solid var(--border);
+position:relative;
+font-size:.89rem;
+line-height:1.78;
+}
+.evlist > li:last-child { border-bottom:none; padding-bottom:0; }
+.evlist > li::before { content:'–'; position:absolute; left:0; color:var(--muted); }
+
+/* special list items */
+.evlist > li.msgbox {
+background:var(--blue-lt);
+border-left:3px solid var(--blue);
+padding:10px 12px 10px 14px;
+color:var(--blue);
+font-weight:700;
+margin-top:8px;
+border-bottom:none;
+border-radius:0 3px 3px 0;
+}
+.evlist > li.msgbox::before { content:''; }
+
+.evlist > li.warnbox {
+background:#F4EFE2;
+border-left:3px solid #8B7544;
+padding:10px 12px 10px 14px;
+color:#4A3B1A;
+margin-top:8px;
+border-bottom:none;
+border-radius:0 3px 3px 0;
+}
+.evlist > li.warnbox::before { content:''; }
+
+/* ─── STAT PILLS ─── */
+.statrow { display:flex; flex-wrap:wrap; gap:8px; margin:8px 0 4px; }
+.spill {
+background:var(--blue-lt);
+border:1px solid #C5D8F5;
+border-radius:3px;
+padding:4px 12px;
+font-size:.82rem; font-weight:700;
+color:var(--blue);
+}
+.spill.neg { background:#FEF2F2; border-color:#F5C2C2; color:#8B1A1A; }
+.spill.neu { background:#F4EFE6; border-color:var(--border); color:var(--muted); }
+
+/* ─── MINI TABLE ─── */
+.mtable {
+width:100%; border-collapse:collapse;
+margin:8px 0; font-size:.82rem;
+}
+.mtable th {
+background:var(--blue); color:#fff;
+padding:6px 12px; text-align:left; font-weight:700;
+}
+.mtable td { padding:6px 12px; border-bottom:1px solid var(--border); }
+.mtable tr:last-child td { border-bottom:none; }
+.mtable tr:nth-child(even) td { background:var(--inner); }
+.fn { font-size:.78rem; color:var(--muted); display:block; margin-top:4px; }
+
+/* highlight */
+.hl { color:var(--blue); font-weight:700; }
+.hn { color:#8B1A1A; font-weight:700; }
+
+/* ─── TOPIC GRID ─── */
+.tgrid {
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:16px; margin-bottom:20px;
+}
+@media(max-width:600px){ .tgrid{ grid-template-columns:1fr; } }
+
+.tc {
+background:var(--card);
+border:1px solid var(--border);
+border-radius:var(--r);
+box-shadow:var(--shadow);
+overflow:hidden;
+display:flex; flex-direction:column;
+}
+.tchd {
+background:var(--blue-lt);
+border-bottom:1px solid #C6D8F5;
+padding:14px 18px;
+display:flex; align-items:flex-start; gap:12px;
+}
+.tnum {
+width:26px; height:26px; min-width:26px;
+background:var(--blue); color:#fff;
+border-radius:50%;
+display:flex; align-items:center; justify-content:center;
+font-size:.78rem; font-weight:800; margin-top:1px;
+}
+.ttitle { font-size:.9rem; font-weight:800; color:var(--blue); line-height:1.5; }
+.tbody {
+padding:16px 18px; flex:1;
+display:flex; flex-direction:column; gap:14px;
+}
+.tbody .tplist li { font-size:.87rem; }
+.tbody .evlist li { font-size:.84rem; }
+.tbody .ev { padding:14px 16px; }
+
+/* ─── CLOSING ─── */
+.closing {
+background:var(--blue); color:#fff;
+border-radius:var(--r);
+padding:32px 36px; margin-bottom:18px;
+}
+.closing h3 {
+font-size:.78rem; font-weight:800;
+letter-spacing:.1em; opacity:.65;
+margin-bottom:16px; text-transform:uppercase;
+}
+.closing ul { list-style:none; padding:0; }
+.closing ul li {
+padding:8px 0 8px 18px;
+position:relative;
+font-size:.93rem; line-height:1.8;
+border-bottom:1px solid rgba(255,255,255,.14);
+}
+.closing ul li:last-child { border-bottom:none; }
+.closing ul li::before {
+content:'▶'; position:absolute; left:0;
+font-size:.58rem; top:13px; opacity:.6;
+}
+
+/* ─── APPENDIX ─── */
+.appendix {
+background:var(--card);
+border:1px solid var(--border);
+border-radius:var(--r);
+box-shadow:var(--shadow);
+padding:24px;
+}
+.appendix h3 {
+font-size:.78rem; font-weight:800;
+letter-spacing:.08em; color:var(--muted);
+text-transform:uppercase;
+padding-bottom:10px;
+border-bottom:1px solid var(--border);
+margin-bottom:16px;
+}
+
+@media(max-width:600px){
+body{ padding:20px 14px 60px; }
+.ph{ padding:28px 22px; }
+.cb{ padding:18px; }
+.closing{ padding:24px 22px; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<!-- ═══ PAGE HEADER ═══ -->
+<div class="ph">
+<h1>운영사업 중기전략 설명회<br>Talking Point &amp; 근거</h1>
+<div class="ph-meta">
+<p><strong>목적</strong> : 실무자들이 ①운영사업을 둘러싼 대내·대외 환경을 이해하고, ②중기전략 수립의 필요성에 공감하여 몰입도 있게 참여하도록 하는 것</p>
+<p><strong>활용</strong> : 첨부 PPT 장표 흐름(표지 → 배경 3대 동인 → 핵심 Agenda → Appendix)에 맞춰 구성</p>
+</div>
+</div>
+
+
+<!-- ═══ 도입 ═══ -->
+<div class="sl">
+<span class="sbadge">Slide 1 — 표지</span>
+<h2>도입</h2>
+</div>
+
+<div class="card">
+<div class="cb">
+<div class="tptag">TALKING POINT</div>
+<ul class="tplist">
+<li>우리 사업부가 <strong>운영(ITO)을 중심에 놓고 중기전략을 짜는 것은 이번이 처음</strong>이다. 그동안 전략대회·설명회는 있었지만, 운영을 정면으로 다룬 적은 없다.</li>
+<li>지금까지의 중기전략은 "ERP 사업을 어떻게 키울까" 같은 <strong>사업 성장 중심</strong>이었고, 운영은 사업팀별로 "왜 우리 팀 운영 이익률이 낮을까" 정도로 따로따로 리뷰해왔다.</li>
+<li>이제는 <strong>사업팀별로 대응할 차원의 문제가 아니라, 사업부 전체 차원에서 전략을 다시 짜야 하는 상황</strong>이 되었다.</li>
+<li>그래서 이 자리는 <strong>"왜 해야만 하는가"에 대한 공감대를 먼저 형성</strong>하기 위한 자리다. 실행은 그다음이다.</li>
+</ul>
+<div class="ev">
+<div class="evtag">붙일 근거 — 왜 공감대 형성이 중요한가</div>
+<ul class="evlist">
+<li><strong>GDC 사례의 교훈</strong> : GDC 도입 초기에 조직적 반발과 오해가 컸다. "왜 해야 하는가, 안 하면 어떻게 되는가"에 대한 설명이 중간 간부를 거쳐 현장까지 제대로 전달되지 않았기 때문이다. 현장 간담회에서 만난 직원들조차 아직 GDC의 취지에 충분히 공감하지 못하고 있었다.</li>
+<li>운영 중기전략도 자칫 <strong>"잘하고 있는 운영을 왜 또 건드리냐"</strong>는 반응이 나올 수 있다. 그래서 취지를 먼저 공유하고, 같은 그림을 본 뒤 실행하려는 것이다.</li>
+<li><strong>실무자가 핵심 주역</strong> : 실제 운영 업무를 담당하고 조직을 이끄는 분들이 리스크와 문제를 가장 잘 안다. 이 전략은 실무자의 견해와 의견 위에서 만들어져야 한다.</li>
+</ul>
+</div>
+</div>
+</div>
+
+
+<!-- ═══ 전략수립 배경 ═══ -->
+<div class="sl">
+<span class="sbadge">Slide 2</span>
+<h2>전략수립 배경</h2>
+</div>
+
+<div class="callout">
+핵심 메시지 : 운영사업을 둘러싼 환경이 <strong>세 방향(고객·기술·사업)에서 동시에</strong> 바뀌고 있어, 가만히 있으면 운영사업은 자연 축소(spiral-down)된다. 그래서 지금 중기전략이 필요하다.
+</div>
+
+<!-- 동인 1 -->
+<div class="card">
+<div class="dhd">
+<div class="num">①</div>
+<div>
+<div class="big">고객환경 변화</div>
+<div class="sm">고객사 및 시장 성장 둔화</div>
+</div>
+</div>
+<div class="cb">
+<div class="tptag">TALKING POINT</div>
+<ul class="tplist">
+<li>우리 ITO의 대부분은 <strong>관계사(특히 전자) 대상</strong>이다. 그 메인 고객의 경영환경이 급격히 악화되고 있다.</li>
+<li>고객이 어려워지면 <strong>가장 먼저 줄이는 것이 IT 비용, 그중에서도 운영비용</strong>이다. 새 투자는 하더라도 기존 운영은 줄이라고 한다.</li>
+<li>즉, <strong>관계사 운영비용 축소는 필연</strong>이다. 그렇다고 직원을 똑같이 줄일 수는 없으니, 어떻게 돌파할지 진지하게 성찰해야 하는 시기다.</li>
+</ul>
+<div class="ev">
+<div class="evtag">붙일 근거</div>
+<ul class="evlist">
+<li><strong>전자 DX 실적 악화</strong> : VD·DA 사업부 전 분기 <span class="hl">6,000억원대 영업손실</span>, '26년 1분기 적자</li>
+<li><strong>수익 구조의 쏠림</strong> : 회자되는 '이익 400조'의 거의 전부(<span class="hl">399조</span>)는 DS(반도체) 몫. <span class="hl">DX는 잘해야 1조</span> 전망. 평년에는 MX 사업부 하나가 한 달에 1조를 벌었던 것과 비교하면 상황이 매우 심각하다.</li>
+<li><strong>비용절감 압박 현실화</strong> : 전자 CFO가 <span class="hl">DX ITO 전 과제 10% 비용감축</span> 지시, 과제별 개별협상 금지(단칼에 정리). 사실상 번복 불가 → 우리도 업무량 축소 범위를 산정해 전자와 협의해야 한다.</li>
+<li><strong>북미 부진</strong> : SEA(미국법인)는 올해뿐 아니라 작년에도 적자인 만성 적자. DX가 미국에서 희망퇴직·Layoff 진행 중(CL4→CL3까지 확대)</li>
+<li><strong>산업 자체의 성장 둔화</strong> (글로벌 '25→'26 전망 YoY) :
+<div class="statrow">
+<span class="spill neu">TV <span class="hl">+1.0%</span> &nbsp;2.08→2.1억대</span>
+<span class="spill neu">가전 <span class="hl">+5.0%</span> &nbsp;$600B→$630B</span>
+<span class="spill neg">무선 <span class="hn">–12.9%</span> &nbsp;12.5→11.0억대</span>
+</div>
+고객사가 성장하지 못하면 IT spending이 줄고, 운영비용 절감 요구는 구조적으로 이어진다.
+</li>
+<li class="msgbox">이건 작년에 준비했어야 할 일인데 미뤄졌다. 지금은 <strong>무조건 해야 하는 상황</strong>이 왔다.</li>
+</ul>
+</div>
+</div>
+</div>
+
+<!-- 동인 2 -->
+<div class="card">
+<div class="dhd">
+<div class="num">②</div>
+<div>
+<div class="big">기술환경 변화</div>
+<div class="sm">Gen AI 기반 운영 자동화</div>
+</div>
+</div>
+<div class="cb">
+<div class="tptag">TALKING POINT</div>
+<ul class="tplist">
+<li>Gen AI는 초기엔 요약·번역·검색 수준이었지만, <strong>2025년(클로드 코드 등장 등) 이후 판이 바뀌었고, 올해는 변화 속도가 더 빨라지고 있다.</strong></li>
+<li>실제 지능이라기보다 <strong>업무 처리 속도</strong>가 어마어마하다. 생소한 분야도 대화로 파악되고, 솔루션 아키텍처까지 그려준다.</li>
+<li>이제는 "한번 써볼까" 수준이 아니라, <strong>이 기술을 활용하지 않으면 생존할 수 없고, IT 전문가라 말할 수도 없다.</strong></li>
+<li>사내 제약(외부 모델 사용 불가 등)을 핑계로 외면하면 계속 처진다. <strong>안 되는 것에 부딪히면 어떻게 우회할지 답을 찾아야 한다.</strong></li>
+</ul>
+<div class="ev">
+<div class="evtag">붙일 근거</div>
+<ul class="evlist">
+<li><strong>사내 우회 사례</strong> : 기획팀이 사내/사외 업무 스코프를 분리해, 집에서 퍼블릭 LLM으로 생성 → 회사로 전송 → 사내 AI로 마무리. 신규 개발은 기밀이 적으니 재택 + 클로드 코드 등으로 코드를 짜서 들여오는 방식도 시도 중.</li>
+<li><strong>Wrapper 서비스의 소멸</strong> : LLM 성능이 수렴하는 가운데, LLM 위에 얹힌 Wrapper 솔루션은 전 세계 약 <span class="hl">3,800개</span>로 추정되나 <span class="hl">1~2년 내 대부분 소멸</span> 전망. (Perplexity가 하던 일을 OpenAI·Anthropic이 흡수) → 커서 AI 같은 개발툴조차 안심할 수 없다.</li>
+<li><strong>개인 중심 자동화의 부상</strong> : 클로드 코어/오픈 클로드 등은 로컬 머신에서 개인 업무를 자동화. 전사 표준화·자동화를 하던 기간계(ERP) 중심 모델, 사내 협업툴(Knox 기반 등)까지 위협 가능. ("내 파일 주면 알아서 해주는데 굳이 별도 툴을 거칠 이유가 있나"는 인식 가능)</li>
+<li><strong>시장 전망</strong> : Gartner(Managed Services Disruption, 2025) — <span class="hl">운영업무 내 인력 개입 비중이 20% 이하로 감소</span> 전망. 현장 체감과 괴리가 있을 수 있으나(실무자는 "20%라도 줄이면 좋겠다"), 시장은 "20%만 남는다"고 본다.</li>
+<li><strong>Gen AI로 인한 Big Tech 인원 감축</strong> (참고 지표) :
+<table class="mtable">
+<thead><tr><th>기업</th><th>감축 규모</th><th>비율</th><th>연도</th></tr></thead>
+<tbody>
+<tr><td>Meta</td><td>16,000명</td><td>전체 20% (검토)</td><td>'26</td></tr>
+<tr><td>MS</td><td>15,000명+</td><td>전체 6%</td><td>'25</td></tr>
+<tr><td>Accenture</td><td>11,000명</td><td>전체 1.4%</td><td>'25</td></tr>
+<tr><td>TCS</td><td>12,000명</td><td>전체 2%</td><td>'25</td></tr>
+<tr><td>IBM</td><td>2,700명</td><td>전체 1%</td><td>'25</td></tr>
+<tr><td>Google</td><td>300명</td><td>전체 0.2%</td><td>'24</td></tr>
+</tbody>
+</table>
+<span class="fn">* 인프라 투자 부담에 따른 비용절감 측면도 크므로 "전부 AI 자동화 때문"이라 단정은 이르나, 그런 개연성은 분명히 있다.</span>
+</li>
+<li><strong>경쟁사의 공세</strong> : TCS·Accenture는 자사 AI 플랫폼으로 운영 생산성을 <span class="hl">20~40% 개선</span>했다고 주장(진위 검증 중). 사실이라면 훨씬 저렴한 비용으로 ITO 서비스가 가능해진다.</li>
+<li><strong>고객의 직접 검증</strong> : 전자 DX가 AI를 활용해 운영업무를 대폭 축소하는 프로젝트를 직접 추진. "어디까지 되는지 직접 검증하겠다"는 입장.</li>
+<li class="msgbox">우리 스스로 자동화로 코스트를 줄이지 않으면, 고객은 비용을 줄이고 자동화로 절감하며 결국 일감을 가져간다. 운영사업 전체가 어떻게 될지 모르는 시기 → <strong>피할 수 없는 생존의 문제</strong>다.</li>
+</ul>
+</div>
+</div>
+</div>
+
+<!-- 동인 3 -->
+<div class="card">
+<div class="dhd">
+<div class="num">③</div>
+<div>
+<div class="big">사업환경 변화</div>
+<div class="sm">대외 MSP 확대를 위한 운영사업 성장 필요</div>
+</div>
+</div>
+<div class="cb">
+<div class="tptag">TALKING POINT</div>
+<ul class="tplist">
+<li>이것이 <strong>원래 문제의식의 출발점</strong>이다 (앞의 두 동인은 진행 중에 추가된 것). 회사는 늘 대외 사업을 키우라고 한다.</li>
+<li>대외 <strong>MSP = 컨설팅 + 구축 + 운영</strong>. 그런데 컨설팅 역량은 약하고, 구축은 ERP 중심으로 하지만, <strong>운영은 아직 대외에서 제대로 못 하고 있다.</strong></li>
+<li>대내 MSP가 큰 이유는 <strong>운영을 꽉 잡고 있기 때문</strong>이다 → 안정적 매출 + 개선과제 + 프로젝트 기회의 선순환. 이 모델을 대외에 이식하지 못하면 대외 확산은 불가능하다.</li>
+<li>지금 대외는 <strong>구축은 성장하는데 운영이 따라오지 못해 둘이 따로 가고 있다.</strong> 이 단절을 푸는 것이 핵심이다.</li>
+</ul>
+<div class="ev">
+<div class="evtag">붙일 근거</div>
+<ul class="evlist">
+<li><strong>대외 구축 고성장</strong> : <span class="hl">1,423억 → 2,937억 (CAGR +27.3%</span>, '23→'26 계획). 겉보기보다 엄청난 성과임에도 KPI 허들 80%에 걸려 제대로 평가받지 못했다.</li>
+<li><strong>대외 운영 역성장</strong> : <span class="hl">610억 → 462억 (CAGR –8.8%</span>). 기존 운영 고객에서 한두 건씩 빠지는데(attrition) 신규 고객은 안 들어와 자연 축소.</li>
+<li><strong>사업모델별 매출 비중 추이</strong> (리셀링 제외) — 구축이 늘어난 만큼 운영이 늘어야 정상인데, 운영 비중이 지속 하락 :
+<table class="mtable">
+<thead><tr><th></th><th>'23년</th><th>'24년</th><th>'25년</th></tr></thead>
+<tbody>
+<tr><td>대내 운영</td><td>54%</td><td>52%</td><td>49%</td></tr>
+<tr><td>대외 운영</td><td>21%</td><td>15%</td><td>10%</td></tr>
+</tbody>
+</table>
+</li>
+<li><strong>하우투(How-to)의 부재</strong> : SOL처럼 ERP 기반 끈끈한 관계로 통째로 가져온 사례는 예외적. KT&amp;G 같은 케이스는 "하겠다"는 의지만 있고 방법이 없어 결국 <strong>"싸게 내자"로 흐른다</strong> → 운영 이익률 악화 → 악순환. (우리 단가는 CNS보다 비싸 수주에서 밀리고 있다)</li>
+<li class="msgbox">좋은 모델 없이 열심히만 하면 기력만 빠진다. <strong>대외 운영을 확대하려면 체계적인 사전 준비가 필요</strong>하다 → 이것이 토론주제로 이어진다.</li>
+</ul>
+</div>
+</div>
+</div>
+
+
+<!-- ═══ 핵심 Agenda ═══ -->
+<div class="sl">
+<span class="sbadge">Slide 3</span>
+<h2>운영사업 중기전략 핵심 Agenda</h2>
+</div>
+
+<div class="callout">
+핵심 메시지 : 위 세 가지 환경 변화에 대응하려면 다음 과제들을 풀어야 한다. <strong>정답을 정해두고 모인 자리가 아니라, 실행 가능한 방안을 함께 찾는 자리</strong>다.
+</div>
+
+<div class="tgrid">
+
+<!-- 토론주제 1 -->
+<div class="tc">
+<div class="tchd">
+<div class="tnum">1</div>
+<div class="ttitle">대내 ITO 대가체계 현실화</div>
+</div>
+<div class="tbody">
+<div>
+<div class="tptag">TALKING POINT</div>
+<ul class="tplist">
+<li>일감이 줄면 그대로 spiral-down이다. 이를 극복할 길은 결국 <strong>대가(단가)를 높이는 것</strong>뿐이다.</li>
+</ul>
+</div>
+<div class="ev">
+<div class="evtag">근거 / 논점</div>
+<ul class="evlist">
+<li>그동안 대내 ITO는 사실상 <strong>단일 단가</strong>였다. 그러나 ERP·PLM·CRM·SCM·HCM·SRM 등 핵심 기간계는 특수 언어·툴(SAP, SFDC 등)을 써 <span class="hl">외주 원가 자체가 비싸다</span> → 원가 구조에 맞게 대가 구조를 차등화해야 한다.</li>
+<li>올해는 전자가 거부 중이나 <strong>궁극적으로 가야 할 방향</strong>. 단, 서비스 품질을 갖추고 경쟁사(TCS·Accenture 등)의 <span class="hl">진입 장벽</span>을 구축해야 한다.</li>
+<li><strong>밸류 프랍(Value Proposition)</strong> : "우리가 비싸다"가 아니라 <span class="hl">"이래서 비싸다"</span>를 설득할 논리를 각 팀이 고민해야 한다.</li>
+<li class="warnbox">⚠ <strong>경고</strong> : 고객이 ITSM 시스템을 스스로 구축하는 순간이 가장 위험하다. 데이터·툴이 그 안에 다 들어가면 운영 인력은 갈아끼울 수 있게 된다. 단기간엔 어렵지만 5~10년 뒤엔 가능할 수 있다 (전자의 세대 교체 + 글로벌 경쟁사 친숙도 상승).</li>
+</ul>
+</div>
+</div>
+</div>
+
+<!-- 토론주제 2 -->
+<div class="tc">
+<div class="tchd">
+<div class="tnum">2</div>
+<div class="ttitle">대외 레거시 운영 방안 (발상의 전환)</div>
+</div>
+<div class="tbody">
+<div>
+<div class="tptag">TALKING POINT</div>
+<ul class="tplist">
+<li>고객은 ERP만 넘기지 않는다. <strong>인프라·레거시까지 통째로</strong> 맡긴다. 고객 레거시는 전자와 달라 — 우리가 모르는 시스템이 된다.</li>
+</ul>
+</div>
+<div class="ev">
+<div class="evtag">근거 / 논점</div>
+<ul class="evlist">
+<li>지금까지의 태도 : "우리가 알아야 운영한다" → 첫 해 모듈당 한 명씩 투입 + 기존 외주 유지 → <span class="hl">기존 코스트 + α</span> → 가격 경쟁력 상실 → 수주 실패.</li>
+<li><strong>필요한 발상의 전환</strong> : 그 솔루션을 몰라도, 잘 아는 외주를 데리고 문제없이 운영할 수 있는 <span class="hl">관리체계·관리스킬</span>을 기르는 것. 레거시와 우리 애플리케이션을 동시에 운영하는 역량. <strong>마인드셋의 전환</strong>이 핵심.</li>
+</ul>
+</div>
+</div>
+</div>
+
+<!-- 토론주제 3 -->
+<div class="tc">
+<div class="tchd">
+<div class="tnum">3</div>
+<div class="ttitle">글로벌 사업장 대응 (GDC 활용)</div>
+</div>
+<div class="tbody">
+<div>
+<div class="tptag">TALKING POINT</div>
+<ul class="tplist">
+<li>고객이 SDS·CNS로 바꾸려는 이유 중 하나가 <strong>글로벌 사업장 확대</strong>다. 운영을 가져오면 "해외 사업장은 어떻게 할 것인가"가 바로 따라온다.</li>
+</ul>
+</div>
+<div class="ev">
+<div class="evtag">근거 / 논점</div>
+<ul class="evlist">
+<li>MES는 거의 수원 중앙에서 100% 운영하지만, ERP가 싱글 인스턴스가 아닌 경우 등은 한국에서 다 처리하기 어렵다. 리저널 ERP 팀이 대외 글로벌을 맡을 준비가 됐는지도 의문.</li>
+<li><strong>KT&amp;G 사례</strong> : 사업설명회에서 영업이 글로벌 사업장 수조차 파악 못 한 채 "GDC로 해보겠다"는 수준 → 수주해도 걱정인 상황.</li>
+<li><strong>우리 GDC의 한계</strong> : 우리는 인도·필리핀·베트남·중국 정도이나, Accenture는 전 세계 <span class="hl">200개 이상</span> GDC를 온쇼어/니어쇼어/오프쇼어로 운영하며 혁신형·로컬특화형·쉐어드서비스형으로 분화. 우리 GDC 모델은 그 반의 반의 반도 못 따라간다.</li>
+<li>현지인 중심 대응을 못 하면 글로벌 운영 사업 자체가 안 된다. 영어가 되면 유럽·미국은 기본 서비스 가능 → <span class="hl">인도 거점 활용 전략</span> 재검토 필요.</li>
+</ul>
+</div>
+</div>
+</div>
+
+<!-- 토론주제 4 -->
+<div class="tc">
+<div class="tchd">
+<div class="tnum">4</div>
+<div class="ttitle">DevOps·신기술 자동화 + 쉐어드 서비스 체계</div>
+</div>
+<div class="tbody">
+<div>
+<div class="tptag">TALKING POINT</div>
+<ul class="tplist">
+<li>운영도 구축도 <strong>신기술 기반 자동화 + 쉐어드 서비스 형태</strong>를 갖추지 않으면 스케일 있는 ITO 사업이 어렵다.</li>
+</ul>
+</div>
+<div class="ev">
+<div class="evtag">근거 / 논점</div>
+<ul class="evlist">
+<li>우리 스스로 코스트를 줄이지 않으면 결국 다 뺏긴다 (동인 ②와 직결).</li>
+<li><strong>GDC를 제대로 쓰자</strong> : 단순 UI 개발을 넘어 <span class="hl">프로그램 개발 → 오프쇼어 컨설턴트</span>까지 키워야 사업 스케일을 갖춘다. AI 중심 조직 통합이 그 첫 단추이고, 다음은 GDC 역량·역할 확대다.</li>
+<li>인도 등 글로벌 거점에서 직접 서비스해야 해외 영업권을 확보할 수 있다. 한산·하만 등 글로벌 기업 고객 대응도 마찬가지.</li>
+</ul>
+</div>
+</div>
+</div>
+
+</div><!-- /tgrid -->
+
+
+<!-- ═══ 마무리 ═══ -->
+<div class="sl">
+<span class="sbadge">마무리</span>
+<h2>마무리</h2>
+</div>
+
+<div class="closing">
+<h3>마무리 메시지</h3>
+<ul>
+<li>세 가지 환경 변화(고객·기술·사업)는 <strong>개별 사업팀이 막을 수 있는 문제가 아니다.</strong> 사업부 전체가 함께 풀어야 한다.</li>
+<li>오늘 공유한 토론주제들에 대해 <strong>리스크와 현실을 가장 잘 아는 여러분의 견해</strong>가 전략의 핵심이다.</li>
+<li>정답을 정해두고 모인 자리가 아니라, <strong>같은 위기의식 위에서 실행 가능한 답을 함께 찾자는 자리</strong>다.</li>
+</ul>
+</div>
+
+
+<!-- ═══ Appendix ═══ -->
+<div class="sl">
+<span class="sbadge">Appendix</span>
+<h2>부록 장표 활용 팁</h2>
+</div>
+
+<div class="appendix">
+<h3>📊 Slide 4·5 활용 가이드</h3>
+<ul class="evlist">
+<li><strong>Slide 4 (3개년 매출·경영계획)</strong> : 토론주제 1·동인 ③ 논의 시 근거로 인용. 핵심 숫자 — 대외 구축 CAGR <span class="hl">+27.3%</span> vs 대외 운영 <span class="hn">–8.8%</span>, 대내 운영 CAGR <span class="hl">+0.9%</span>로 사실상 정체.</li>
+<li><strong>Slide 5 (전자 DS·DX YoY)</strong> : 동인 ① 설명 시 인용. DS는 고성장(+66.8%→+17.1%)이나 <span class="hl">DX는 +2.5%→+7.2%로 저성장</span>, VD는 거의 정체(–0.2%→+0.2%) — "고객사 성장 둔화"의 직접 증거.</li>
+</ul>
+</div>
+
+</div><!-- /wrap -->
+</body>
+</html>
